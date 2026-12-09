@@ -15,7 +15,9 @@
 
 <br />
 
-<sub>I</sub> **ABOUT**
+<img src="./assets/fresco-strip-1-about.jpg" width="100%" alt="I · About" />
+
+<img align="right" width="190" src="./assets/fresco-angel-wings.png" alt="A marble angel with open wings, graded to the fresco palette" />
 
 Independent product builder from Kazakhstan. I turn early ideas into working systems: connected devices, firmware, data flows, interfaces, and the product experience around them.
 
@@ -23,7 +25,9 @@ I work where AI meets the physical world — digital health, computer vision, em
 
 I also design and build **websites and landing pages for startups** — fast, animated, built to convert. See [adyoka.tech](https://www.adyoka.tech).
 
-<sub>II</sub> **TOOLKIT**
+<br clear="right" />
+
+<img src="./assets/fresco-strip-2-toolkit.jpg" width="100%" alt="II · Toolkit" />
 
 **AI & data** — Python, machine learning, computer vision, explainable risk models<br />
 **Product & web** — TypeScript, React, Next.js, Flutter, Supabase<br />
@@ -33,7 +37,7 @@ I also design and build **websites and landing pages for startups** — fast, an
   <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,flutter,dart,godot,arduino,supabase,git&theme=dark&perline=10" alt="Python, TypeScript, React, Next.js, Flutter, Dart, Godot, Arduino, Supabase, and Git" />
 </p>
 
-<sub>III</sub> **SELECTED WORK**
+<img src="./assets/fresco-strip-3-work.jpg" width="100%" alt="III · Selected work" />
 
 [OcuWave](https://github.com/sNibaAdeka/OcuWaveFullDone)<br />
 Connected ophthalmic platform for intraocular pressure monitoring — device, ESP32 firmware, Wi-Fi transfer, clinician dashboard, and 3D product experience.
@@ -64,11 +68,11 @@ Computer-vision prototypes for hand gestures, body tracking, reaction recognitio
 
 </details>
 
-<sub>IV</sub> **NOW**
+<img src="./assets/fresco-strip-4-now.jpg" width="100%" alt="IV · Now" />
 
 Building OcuWave, taking on website projects for startups, and experimenting with tools that make complex technology easier to see, understand, and use.
 
-<sub>V</sub> **ACTIVITY**
+<img src="./assets/fresco-strip-5-activity.jpg" width="100%" alt="V · Activity" />
 
 <img align="right" width="215" src="./assets/fresco-angel.png" alt="A marble angel holding a garment, graded to the fresco palette" />
 
@@ -83,3 +87,5 @@ Building OcuWave, taking on website projects for startups, and experimenting wit
 <br clear="right" />
 
 Open to meaningful collaboration in AI, health technology, embedded systems, product design — and to building your next website.
+
+<a href="https://www.adyoka.tech"><img src="./assets/fresco-strip-end.jpg" width="100%" alt="Open to new projects — adyoka.tech" /></a>
