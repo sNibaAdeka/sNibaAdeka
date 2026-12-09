@@ -18,7 +18,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#E8B36C&color_dots=#161B22,#4A1D1E,#8A3728,#C9342C,#E8B36C
+            dist/snake-dark.svg?palette=github-dark&color_snake=#E9C87A&color_dots=#161B22,#23264A,#3D4070,#5C5F8C,#C9C6DC
 
       - name: Publish animation asset
         uses: crazy-max/ghaction-github-pages@v4

@@ -1,23 +1,23 @@
 <a href="https://www.adyoka.tech">
-  <img src="./assets/fresco-banner.webp" width="100%" alt="Adilbek Sarsembayev — a painted Baroque sky with marble angels and drifting clouds. AI · MedTech · Hardware · Websites for startups. adyoka.tech" />
+  <img src="./assets/fresco-banner.webp" width="100%" alt="Adilbek Sarsembayev — a night-blue Baroque sky with silver marble angels and drifting clouds. AI · MedTech · Hardware · Websites for startups. adyoka.tech" />
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=E8B36C&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+for+the+physical+world.;Websites+and+landing+pages+for+startups.;AI+%C2%B7+MedTech+%C2%B7+Hardware+%C2%B7+Interactive+3D" alt="Building intelligent systems for the physical world" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=E9C87A&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+for+the+physical+world.;Websites+and+landing+pages+for+startups.;AI+%C2%B7+MedTech+%C2%B7+Hardware+%C2%B7+Interactive+3D" alt="Building intelligent systems for the physical world" />
 </p>
 
 <p align="center">
-  <a href="https://www.adyoka.tech"><img src="https://img.shields.io/badge/adyoka.tech-e8b36c?style=flat-square&labelColor=2a0c0a&logo=safari&logoColor=fbeee2" alt="Website: adyoka.tech" /></a>
-  <a href="https://www.linkedin.com/in/adilbek-sarsembayev-b4b88238b/"><img src="https://img.shields.io/badge/linkedin-8a3728?style=flat-square&labelColor=2a0c0a&logo=linkedin&logoColor=fbeee2" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/sniba_adeka/"><img src="https://img.shields.io/badge/instagram-8a3728?style=flat-square&labelColor=2a0c0a&logo=instagram&logoColor=fbeee2" alt="Instagram" /></a>
-  <a href="mailto:adyoka.sars@gmail.com"><img src="https://img.shields.io/badge/adyoka.sars@gmail.com-8a3728?style=flat-square&labelColor=2a0c0a&logo=gmail&logoColor=fbeee2" alt="Email" /></a>
+  <a href="https://www.adyoka.tech"><img src="https://img.shields.io/badge/adyoka.tech-e9c87a?style=flat-square&labelColor=0b0d1c&logo=safari&logoColor=f1edf7" alt="Website: adyoka.tech" /></a>
+  <a href="https://www.linkedin.com/in/adilbek-sarsembayev-b4b88238b/"><img src="https://img.shields.io/badge/linkedin-5c5f8c?style=flat-square&labelColor=0b0d1c&logo=linkedin&logoColor=f1edf7" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/sniba_adeka/"><img src="https://img.shields.io/badge/instagram-5c5f8c?style=flat-square&labelColor=0b0d1c&logo=instagram&logoColor=f1edf7" alt="Instagram" /></a>
+  <a href="mailto:adyoka.sars@gmail.com"><img src="https://img.shields.io/badge/adyoka.sars@gmail.com-5c5f8c?style=flat-square&labelColor=0b0d1c&logo=gmail&logoColor=f1edf7" alt="Email" /></a>
 </p>
 
 <br />
 
 <img src="./assets/fresco-strip-1-about.jpg" width="100%" alt="I · About" />
 
-<img align="right" width="190" src="./assets/fresco-angel-wings.png" alt="A marble angel with open wings, graded to the fresco palette" />
+<img align="right" width="230" src="./assets/fresco-angel-bust.png" alt="The head and wings of a marble angel, graded to silver" />
 
 Independent product builder from Kazakhstan. I turn early ideas into working systems: connected devices, firmware, data flows, interfaces, and the product experience around them.
 
@@ -74,10 +74,10 @@ Building OcuWave, taking on website projects for startups, and experimenting wit
 
 <img src="./assets/fresco-strip-5-activity.jpg" width="100%" alt="V · Activity" />
 
-<img align="right" width="215" src="./assets/fresco-angel.png" alt="A marble angel holding a garment, graded to the fresco palette" />
+<img align="right" width="200" src="./assets/fresco-angel-garment.png" alt="A marble angel holding a garment, graded to silver" />
 
 <p align="left">
-  <img width="540" src="https://streak-stats.demolab.com?user=sNibaAdeka&theme=dark&hide_border=true&background=0D1117&ring=C9342C&fire=E8B36C&currStreak=E8B36C&currStreakLabel=E8B36C&sideNums=FBEEE2&sideLabels=E6C6B1&dates=B98A78&stroke=4A1D1E" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
+  <img width="540" src="https://streak-stats.demolab.com?user=sNibaAdeka&theme=dark&hide_border=true&background=0D1117&ring=8A86C0&fire=E9C87A&currStreak=E9C87A&currStreakLabel=E9C87A&sideNums=F1EDF7&sideLabels=C3BDD6&dates=8C88A8&stroke=23264A" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
 </p>
 
 <p align="left">
