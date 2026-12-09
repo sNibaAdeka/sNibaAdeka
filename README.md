@@ -1,19 +1,29 @@
-<p>
-  <strong>ADILBEK SARSEMBAYEV</strong><br />
-  <sub>AI · MEDTECH · HARDWARE · INTERACTIVE 3D</sub>
+<a href="https://www.adyoka.tech">
+  <img src="./assets/fresco-banner.webp" width="100%" alt="Adilbek Sarsembayev — a painted Baroque sky with marble angels and drifting clouds. AI · MedTech · Hardware · Websites for startups. adyoka.tech" />
+</a>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=E8B36C&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+for+the+physical+world.;Websites+and+landing+pages+for+startups.;AI+%C2%B7+MedTech+%C2%B7+Hardware+%C2%B7+Interactive+3D" alt="Building intelligent systems for the physical world" />
 </p>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=2ED1E6&vCenter=true&width=650&lines=Building+intelligent+systems+for+the+physical+world.;AI+%C2%B7+MedTech+%C2%B7+Hardware+%C2%B7+Interactive+3D" alt="Building intelligent systems for the physical world" />
+<p align="center">
+  <a href="https://www.adyoka.tech"><img src="https://img.shields.io/badge/adyoka.tech-e8b36c?style=flat-square&labelColor=2a0c0a&logo=safari&logoColor=fbeee2" alt="Website: adyoka.tech" /></a>
+  <a href="https://www.linkedin.com/in/adilbek-sarsembayev-b4b88238b/"><img src="https://img.shields.io/badge/linkedin-8a3728?style=flat-square&labelColor=2a0c0a&logo=linkedin&logoColor=fbeee2" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/sniba_adeka/"><img src="https://img.shields.io/badge/instagram-8a3728?style=flat-square&labelColor=2a0c0a&logo=instagram&logoColor=fbeee2" alt="Instagram" /></a>
+  <a href="mailto:adyoka.sars@gmail.com"><img src="https://img.shields.io/badge/adyoka.sars@gmail.com-8a3728?style=flat-square&labelColor=2a0c0a&logo=gmail&logoColor=fbeee2" alt="Email" /></a>
 </p>
 
-<sub>01</sub> **ABOUT**
+<br />
+
+<sub>I</sub> **ABOUT**
 
 Independent product builder from Kazakhstan. I turn early ideas into working systems: connected devices, firmware, data flows, interfaces, and the product experience around them.
 
 I work where AI meets the physical world — digital health, computer vision, embedded hardware, and interactive 3D.
 
-<sub>02</sub> **TOOLKIT**
+I also design and build **websites and landing pages for startups** — fast, animated, built to convert. See [adyoka.tech](https://www.adyoka.tech).
+
+<sub>II</sub> **TOOLKIT**
 
 **AI & data** — Python, machine learning, computer vision, explainable risk models<br />
 **Product & web** — TypeScript, React, Next.js, Flutter, Supabase<br />
@@ -23,7 +33,7 @@ I work where AI meets the physical world — digital health, computer vision, em
   <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,flutter,dart,godot,arduino,supabase,git&theme=dark&perline=10" alt="Python, TypeScript, React, Next.js, Flutter, Dart, Godot, Arduino, Supabase, and Git" />
 </p>
 
-<sub>03</sub> **SELECTED WORK**
+<sub>III</sub> **SELECTED WORK**
 
 [OcuWave](https://github.com/sNibaAdeka/OcuWaveFullDone)<br />
 Connected ophthalmic platform for intraocular pressure monitoring — device, ESP32 firmware, Wi-Fi transfer, clinician dashboard, and 3D product experience.
@@ -54,16 +64,16 @@ Computer-vision prototypes for hand gestures, body tracking, reaction recognitio
 
 </details>
 
-<sub>04</sub> **NOW**
+<sub>IV</sub> **NOW**
 
-Building OcuWave and experimenting with tools that make complex technology easier to see, understand, and use.
+Building OcuWave, taking on website projects for startups, and experimenting with tools that make complex technology easier to see, understand, and use.
 
-<sub>05</sub> **ACTIVITY**
+<sub>V</sub> **ACTIVITY**
 
-<img align="right" width="215" src="./assets/shadow-hand.png" alt="Dark illustrated figure reaching forward" />
+<img align="right" width="215" src="./assets/fresco-angel.png" alt="A marble angel holding a garment, graded to the fresco palette" />
 
 <p align="left">
-  <img width="540" src="https://streak-stats.demolab.com?user=sNibaAdeka&theme=dark&hide_border=true&background=0D1117&ring=139BB7&fire=2ED1E6&currStreakLabel=2ED1E6&sideLabels=F4FBFC&dates=728A92" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
+  <img width="540" src="https://streak-stats.demolab.com?user=sNibaAdeka&theme=dark&hide_border=true&background=0D1117&ring=C9342C&fire=E8B36C&currStreak=E8B36C&currStreakLabel=E8B36C&sideNums=FBEEE2&sideLabels=E6C6B1&dates=B98A78&stroke=4A1D1E" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
 </p>
 
 <p align="left">
@@ -72,4 +82,4 @@ Building OcuWave and experimenting with tools that make complex technology easie
 
 <br clear="right" />
 
-Open to meaningful collaboration in AI, health technology, embedded systems, and product design.
+Open to meaningful collaboration in AI, health technology, embedded systems, product design — and to building your next website.
